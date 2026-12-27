@@ -1,9 +1,9 @@
 name: CI
 on:
   push:
-    branches: [login]
+    branches: [main]
   pull_request:
-    branches: [login]
+    branches: [main]
   workflow_dispatch:
 permissions:
   contents: read
@@ -20,3 +20,4 @@ jobs:
           persist-credentials: false
       - run: python3 verificar.py
       - run: node --check "LOGIN LANDING PAGE/login.js"
+      - run: node --test "LOGIN LANDING PAGE/regras.test.js"
