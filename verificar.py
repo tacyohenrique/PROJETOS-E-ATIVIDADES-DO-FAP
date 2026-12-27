@@ -26,6 +26,6 @@ pagina = Pagina()
 pagina.feed((pasta / "login.html").read_text(encoding="utf8"))
 pagina.close()
 assert pagina.campos == pagina.rotulos == {"apelido", "codigo"}
-assert pagina.arquivos == {"login.css", "login.js"}
+assert pagina.arquivos == {"login.css", "login.js", "regras.js"}
 for arquivo in pagina.arquivos:
     assert (pasta / arquivo).read_text(encoding="utf8").strip(), arquivo

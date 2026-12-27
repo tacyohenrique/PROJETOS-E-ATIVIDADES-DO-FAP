@@ -28,7 +28,14 @@ button { color: white; background: #105448; cursor: pointer; font-weight: 700; b
 button:hover { background: #103b39 }
 button span { float: right }
 :focus-visible { outline: 3px solid #126fd6; outline-offset: 3px }
+[aria-invalid=true] { border: 2px solid #b3261e }
 output { min-height: 3em; color: #105448 }
+output.falhou, section .erro { color: #b3261e }
+.erro { margin: 6px 0 0; font-weight: 600 }
+.erro:empty { display: none }
+.erro::before { content: "\26A0\FE0E\00A0" / "" }
+output:not(:empty)::before { content: "\2713\00A0" / "" }
+output.falhou:not(:empty)::before { content: "\26A0\FE0E\00A0" / "" }
 @media (max-width: 680px) {
   body { padding: 12px }
   main { grid-template-columns: 1fr }

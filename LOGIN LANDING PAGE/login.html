@@ -5,6 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Entrada de visitante · FAP</title>
   <link rel="stylesheet" href="login.css">
+  <script src="regras.js" defer></script>
   <script src="login.js" defer></script>
 </head>
 <body>
@@ -20,9 +21,11 @@
       <p>Simule uma entrada com os dados fictícios abaixo. Não use sua senha pessoal.</p>
       <form autocomplete="off">
         <label for="apelido">Apelido de teste</label>
-        <input id="apelido" required pattern="visitante" aria-describedby="ajuda" placeholder="visitante">
+        <input id="apelido" required autocapitalize="none" spellcheck="false" aria-describedby="ajuda erro-apelido" placeholder="visitante">
+        <p class="erro" id="erro-apelido"></p>
         <label for="codigo">Código de teste</label>
-        <input id="codigo" required pattern="2026" inputmode="numeric" aria-describedby="ajuda" placeholder="2026">
+        <input id="codigo" required inputmode="numeric" aria-describedby="ajuda erro-codigo" placeholder="2026">
+        <p class="erro" id="erro-codigo"></p>
         <p id="ajuda">Use <strong>visitante</strong> e o código <strong>2026</strong>.</p>
         <button>Simular entrada <span aria-hidden="true">→</span></button>
         <output aria-live="polite"></output>
