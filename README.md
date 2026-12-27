@@ -1,5 +1,18 @@
 # Atividades do FAP
 
-A branch **login** contém o exercício [Entrada de visitante](LOGIN%20LANDING%20PAGE/login.html). Baixe a branch e abra o HTML no navegador. O formulário simula a entrada sem conta real, servidor ou armazenamento.
+Exercícios de tela feitos no curso Formação Acelerada em Programação.
 
-Para conferir a página, execute `python3 verificar.py` e `node --check "LOGIN LANDING PAGE/login.js"`. O GitHub Actions repete as duas verificações.
+- [Entrada de visitante](LOGIN%20LANDING%20PAGE/login.html): formulário que simula uma entrada, sem conta real, servidor ou armazenamento.
+
+## Abrir
+
+Baixe o repositório e abra `LOGIN LANDING PAGE/login.html` no navegador. Não precisa instalar nada.
+
+## Conferir
+
+```bash
+python3 verificar.py
+node --test "LOGIN LANDING PAGE/regras.test.js"
+```
+
+O GitHub Actions repete as verificações a cada envio para a `main` e a cada PR.
